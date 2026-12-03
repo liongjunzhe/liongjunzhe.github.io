@@ -1,52 +1,56 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald:wght@400;500&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    margin: 0;
     font-family: "Work Sans", sans-serif;
     background-color: #000000;
+    color: #ffffff;
+    overflow-x: hidden;
 }
 
 .banner1 {
-    display: flex !important;
-    flex-direction: row !important;
+    display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 20px 40px;
+    padding: 25px 40px;
     color: #ffffff;
     position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
 }
 
 .romaliya {
-    display: flex !important;
-    flex-direction: row !important;
+    display: flex;
     align-items: center;
     gap: 12px;
 }
 
 .logo-img {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
     object-fit: contain;
 }
 
 .logo-text {
-    font-family: 'Bebas Neue', sans-serif !important;
-    font-size: 28px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
     color: #ffffff;
     letter-spacing: 2.5px;
     line-height: 1;
 }
 
 .menu {
-    display: flex !important;
-    flex-direction: row !important;
+    display: flex;
     align-items: center;
     gap: 28px;
 }
@@ -54,7 +58,6 @@ body {
 .menu a {
     color: #ffffff;
     text-decoration: none;
-    font-family: "Work Sans", sans-serif;
     font-size: 13px;
     letter-spacing: 0.5px;
     transition: color 0.2s ease;
@@ -66,52 +69,85 @@ body {
 
 .hamberger {
     display: none;
+    cursor: pointer;
 }
 
 .bigbox {
     display: flex;
+    min-height: 680px;
+    background-color: #000000;
 }
 
 .boximg {
     background-image: url('../image/image1.png');
-    min-height: 700px;
-    flex: 1;
-
+    background-size: cover;
+    background-position: center;
+    flex: 1.15;
 }
 
 .box-taxt {
-    color: white;
     flex: 1;
-    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 70px 60px;
     text-align: center;
+}
+
+.eyebrow-sub {
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    color: #cccccc;
+    margin-bottom: 10px;
 }
 
 .box-taxt h1 {
-    font-size: 50px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+.story-desc {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #d8d8d8;
+    max-width: 440px;
 }
 
 .seasonal-container {
-    background-color: white;
-    font-size: 30px;
+    background-color: #ffffff;
+    color: #111111;
     text-align: center;
-    padding: 100px 0;
-    align-items: center;
+    padding: 80px 0 90px;
     display: flex;
     flex-direction: column;
+    align-items: center;
+}
+
+.seasonal-container h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 42px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    margin-bottom: 45px;
 }
 
 .img123 {
     display: flex;
-    gap: 10px;
+    gap: 12px;
     width: 100%;
+    margin-bottom: 45px;
 }
 
 .img1 {
     background-image: url('../image/image80.png');
     background-position: center;
     background-size: cover;
-    min-height: 600px;
-    width: 100%;
+    height: 480px;
     flex: 1;
 }
 
@@ -119,79 +155,276 @@ body {
     background-image: url('../image/commitment-salad 1.png');
     background-position: center;
     background-size: cover;
-    min-height: 600px;
-    width: 100%;
+    height: 480px;
     flex: 1;
 }
 
 .seasonal-container p {
-    font-size: 20px;
-    width: 1032px;
+    font-family: 'Lora', serif;
+    font-size: 14.5px;
+    line-height: 1.85;
+    color: #333333;
+    max-width: 960px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.herobig {
+    background-color: #000000;
 }
 
 .hero-banner {
-    color: white;
     display: flex;
-}
-
-.hero-banner p {
-    font-family: "Lora", sans-serif;
-    font-size: 20px;
-}
-
-.hero-banner {
-    display: flex;
+    min-height: 560px;
+    position: relative;
 }
 
 .herotaxt {
-    flex: 1;
+    flex: 0.9;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    text-align: center;
+    padding: 60px 50px;
+    z-index: 2;
+}
+
+.herotaxt h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.herotaxt p {
+    font-family: "Lora", serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #d8d8d8;
+    max-width: 340px;
 }
 
 .heroimg1 {
     display: flex;
-    flex: 1;
+    flex: 1.3;
+    gap: 8px;
 }
 
 .img5 {
     background-image: url('../image/image 212.png');
-    flex: 1;
-    height: 700px;
+    flex: 1.2;
     background-size: cover;
+    background-position: center;
 }
 
 .img6 {
     background-image: url('../image/image 214.png');
     flex: 0.8;
-    height: 700px;
     background-size: cover;
+    background-position: center;
 }
 
-.undertaxt {
+.achievements-section {
+    position: relative;
+    width: 100%;
+    min-height: 620px;
     background-image: url('../image/image 181.jpg');
-    height: 900px;
     background-size: cover;
-    color: white;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 20px;
 }
 
+.achievements-section .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 15, 15, 0.72);
+    z-index: 1;
+}
 
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
 
+.achievements-header {
+    margin-bottom: 65px;
+}
+
+.main-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 42px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.subtitle-text {
+    font-family: 'Lora', serif;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #d8d8d8;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.achievement-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.step-number {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.divider {
+    width: 55px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.35);
+    margin-bottom: 35px;
+}
+
+.award-badge {
+    width: 210px;
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.award-badge:hover {
+    transform: translateY(-5px);
+}
+
+.award-badge img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.badge-transparent {
+    background: transparent;
+}
+
+.badge-dark-box {
+    background-color: #000000;
+    padding: 18px;
+}
+
+.badge-white-box {
+    background-color: #ffffff;
+    padding: 12px;
+}
+
+.footer-section {
+    position: relative;
+    width: 100%;
+    padding: 75px 20px;
+    background-image: url('../image/image.png');
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #ffffff;
+}
+
+.footer-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 1;
+}
+
+.footer-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.footer-logo span {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 2.1rem;
+    letter-spacing: 3px;
+}
+
+.footer-text {
+    font-family: 'Lora', serif;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: #cccccc;
+    margin-bottom: 30px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+}
+
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+.icon-btn img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.icon-btn:hover {
+    transform: translateY(-3px);
+}
 
 @media (max-width: 992px) {
 
-    .hero-banner {
-        height: 380px;
+    .header {
+        padding: 20px 30px;
     }
 
     .menu {
-        display: none !important;
+        display: none;
     }
 
     .hamberger {
-        display: block !important;
+        display: block;
     }
 
     .bigbox {
@@ -201,194 +434,167 @@ body {
 
     .boximg {
         width: 100%;
-        min-height: auto;
-        aspect-ratio: 4 / 3.6;
+        height: 480px;
+        flex: none;
     }
 
     .box-taxt {
-        width: 100%;
-        padding: 45px 45px 55px;
+        padding: 55px 40px 65px;
     }
 
     .box-taxt h1 {
         font-size: 40px;
     }
 
-    .menu-grid {
-        flex-direction: column;
+    .seasonal-container {
+        padding: 65px 0 70px;
+    }
+
+    .seasonal-container h1 {
+        font-size: 36px;
+        margin-bottom: 35px;
+    }
+
+    .img1,
+    .img2 {
+        height: 320px;
+    }
+
+    .hero-banner {
+        min-height: 440px;
         align-items: center;
-        gap: 55px;
+        justify-content: center;
     }
 
-    .menu-card {
-        max-width: 340px;
+    .herotaxt {
+        position: relative;
+        z-index: 3;
+        max-width: 540px;
+        padding: 40px 30px;
+    }
+
+    .herotaxt p {
+        max-width: 480px;
+    }
+
+    .heroimg1 {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+    }
+
+    .img5 {
         width: 100%;
+        height: 100%;
     }
 
-    .hero-banner {
-        height: 340px;
+    .img5::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.55);
     }
 
-    .main-title {
-        font-size: 38px;
-    }
-}
-
-.collage-board {
-    aspect-ratio: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    max-width: 380px;
-}
-
-.item-img {
-    position: static;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 3 / 4;
-    margin-bottom: 14px;
-}
-
-.item-text {
-    position: static;
-    white-space: normal;
-    text-align: center;
-    margin-bottom: 45px;
-}
-
-.img-1 {
-    order: 1;
-}
-
-.text-1 {
-    order: 2;
-}
-
-.img-2 {
-    order: 3;
-}
-
-.text-2 {
-    order: 4;
-}
-
-.img-3 {
-    order: 5;
-}
-
-.text-3 {
-    order: 6;
-}
-
-.membership-banner {
-    height: 300px;
-}
-
-.membership-title {
-    font-size: 34px;
-}
-
-.tier-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    max-width: 620px;
-    gap: 28px;
-}
-
-.tier-card {
-    min-height: 400px;
-}
-
-
-
-@media (max-width: 767px) {
-    .banner1 {
-        padding: 14px 20px;
-    }
-
-    .boximg {
-        aspect-ratio: 1 / 1.05;
-    }
-
-    .box-taxt {
-        padding: 36px 24px 48px;
-    }
-
-    .box-taxt h1 {
-        font-size: 34px;
-    }
-
-    .seasonal-section {
-        padding: 60px 20px;
-    }
-
-    .eyebrow {
-        font-size: 22px;
-    }
-
-    .section-title {
-        font-size: 30px;
-    }
-
-    .menu-card {
-        max-width: 300px;
-    }
-
-    .oval-img {
-        max-width: 270px;
-        height: 350px;
-    }
-
-    .hero-banner {
-        height: 290px;
-    }
-
-    .main-title {
-        font-size: 30px;
-    }
-
-    .description {
-        font-size: 13.5px;
-    }
-
-    .description br,
-    .membership-desc br {
+    .img6 {
         display: none;
     }
 
-    .collage-board {
-        max-width: 300px;
+    .achievements-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
     }
 
-    .item-text {
-        font-size: 15px;
-        margin-bottom: 38px;
+    .subtitle-text br {
+        display: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    .banner1 {
+        padding: 16px 20px;
     }
 
-    .membership-banner {
-        height: 270px;
+    .logo-text {
+        font-size: 22px;
     }
 
-    .membership-title {
-        font-size: 28px;
+    .boximg {
+        height: 280px;
     }
 
-    .membership-desc {
+    .box-taxt {
+        padding: 40px 24px 50px;
+    }
+
+    .box-taxt h1 {
+        font-size: 32px;
+    }
+
+    .story-desc {
         font-size: 13px;
     }
 
-    .tier-cards-section {
-        padding: 55px 20px 70px;
+    .seasonal-container {
+        padding: 50px 0 55px;
     }
 
-    .tier-container {
-        grid-template-columns: 1fr;
-        max-width: 300px;
-        gap: 24px;
+    .seasonal-container h1 {
+        font-size: 30px;
+        padding: 0 20px;
+        margin-bottom: 28px;
     }
 
-    .tier-card {
-        min-height: 380px;
+    .img123 {
+        margin-bottom: 30px;
+    }
+
+    .img1 {
+        height: 260px;
+    }
+
+    .img2 {
+        display: none;
+    }
+
+    .seasonal-container p {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .hero-banner {
+        min-height: 360px;
+    }
+
+    .herotaxt h1 {
+        font-size: 30px;
+    }
+
+    .herotaxt p {
+        font-size: 13px;
+    }
+
+    .achievements-section {
+        padding: 65px 20px;
+    }
+
+    .main-title {
+        font-size: 32px;
+    }
+
+    .subtitle-text {
+        font-size: 13px;
+    }
+
+    .award-badge {
+        width: 180px;
+        height: 180px;
+    }
+
+    .footer-text br {
+        display: none;
+    }
+
+    .footer-text {
+        font-size: 12.5px;
     }
 }
